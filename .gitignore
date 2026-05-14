@@ -1,0 +1,32 @@
+# Local firmware and WchIspStudio-generated configs.
+*.hex
+*.HEX
+*.bin
+*.BIN
+*.ini
+*.INI
+
+# Keep repo-authored docs and source files, but do not commit private MOK keys.
+.module-signing/
+
+# Kernel module build products.
+*.ko
+*.o
+*.mod
+*.mod.c
+*.cmd
+*.mk
+.tmp_versions/
+Module.symvers
+Module.markers
+modules.order
+
+# Debug traces and logs.
+*.log
+*.trace
+*.strace
+
+# Editor and OS noise.
+.DS_Store
+Thumbs.db
+*~

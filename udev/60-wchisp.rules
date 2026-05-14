@@ -1,0 +1,8 @@
+# WCH CH37x USB ISP bootloader access.
+# This covers WCH ISP USB devices and the /dev/ch37x* character nodes
+# created by the ch37x kernel module.
+
+SUBSYSTEM=="usb", ATTR{idVendor}=="1a86", ATTR{idProduct}=="55e0", MODE="0666", TAG+="uaccess", ENV{ID_MM_DEVICE_IGNORE}="1"
+SUBSYSTEM=="usb", ATTR{idVendor}=="4348", ATTR{idProduct}=="55e0", MODE="0666", TAG+="uaccess", ENV{ID_MM_DEVICE_IGNORE}="1"
+
+SUBSYSTEM=="usbmisc", KERNEL=="ch37x*", MODE="0666", TAG+="uaccess", ENV{ID_MM_DEVICE_IGNORE}="1"
